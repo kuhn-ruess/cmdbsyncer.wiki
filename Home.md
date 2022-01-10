@@ -4,6 +4,6 @@ There is a Frontend where rules can be set which effect this process.
 
 
 ## Installation
-* [[Manual-Run|Manual run Frontend]]
+* [[Manual (for testing)]]
 * [[Deploy-UWSGI|Deploy with Nginx and UWSGI]]
 * [[Deply-Dokcer|Deploy with Docker Compose]]
