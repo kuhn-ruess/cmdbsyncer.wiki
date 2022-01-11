@@ -24,7 +24,9 @@ Label Rules control, which of the found attributes are written as Labels to Chec
 
 
 <img width="700" alt="grafik" src="https://user-images.githubusercontent.com/899110/148950585-22b58f8a-337f-42ab-a280-fafda2707587.png">
+
 Multiple Conditions can be added so that it is not needed to add always the same Rule, but just for another Tag. The Condition directly matches to the Tag Name. 
 
 <img width="511" alt="grafik" src="https://user-images.githubusercontent.com/899110/148951065-3ecbdab4-3cfe-422b-9106-5ecf74fff5f3.png">
+
 Multiple Outcomes can be picked. For Example, to Add or Dismiss the Tag. This way, it's possible to build a Whitelist. Or It's possible to Convert the Label Value. So, you change it to lower case, strip white spaces or replace White spaces with underscore. 
