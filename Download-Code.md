@@ -8,3 +8,4 @@ If you plan to deploy using UWSGI (which is also fine for Production), you may w
 - Change in a directory where you want to download. In my example, I use ~git, so it's _cd ~git_,
 - Clone the Source code: _git clone https://github.com/Bastian-Kuhn/cmdb-syncer.git_
 - Change to new directory: _cd cmdb-syncer_
+- Now Follow the Description like in [[Docker]], [[UWSGI]] or [[Manual]]
