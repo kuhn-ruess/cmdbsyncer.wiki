@@ -1,7 +1,8 @@
 To access the Frontend, the Application needs to be started either as [[Docker]] Container, [[Manual]] or with [[UWSGI]].
-Per default, you will not have any Nginx or Apache as Reverse Proxy. But this is advised for Production. See here how to setup the [[Frontend Login]]. To Set up the [[Reverse Proxy]] will be described in that link. But it's basically the same Mechanism Checkmk also uses.
+Per default, you will not have any Nginx or Apache as Reverse Proxy. But this is advised for Production. See here how to setup the [[Frontend Login]] (You need a user to login). How to Set up the Reverse Proxy will be described in the [[UWSGI]] link. It's basically the same Mechanism Checkmk also uses.
 
-When you have the Reverse Proxy, just enter https://your-nice-address/admin. Otherwise, it's http://server-ip:8080/admin. Note that you require the Proxy in any case if you want Encryption. But that is not related to this application, but to the Web server you use. 
+
+When you have the Reverse Proxy, just enter https://your-nice-address/path/admin. If there are Problems with links, set the BASE_PREFIX as described in [[UWSGI]] Otherwise, it's http://server-ip:8080/admin. Note that you require the Proxy in any case if you want Encryption. But that is not related to this application, but to the Web server you use. 
 
 As of now, you will see Home, Hosts, Rules and Config.
 
