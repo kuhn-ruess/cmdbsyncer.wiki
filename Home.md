@@ -7,8 +7,8 @@ To get Data from your Custom Source into the System, you need [[Plugins]]. This 
 The Final Step then is to set up the needed [[Jobs]] with Cron so that the sync will run. 
 
 ## How it works basically
+![2022-05-16 Basic Principle](https://user-images.githubusercontent.com/899110/168561296-ee73bd15-9a8a-47aa-bea5-4759309e3849.png)
 
-![2022-05-16 Basic Principle](https://user-images.githubusercontent.com/899110/168558802-71487596-bd79-4bc5-95dd-bfe13bb14237.png)
 
 
 ## Additional Documentation (extern)
