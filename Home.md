@@ -16,6 +16,8 @@ The Final Step then is to set up the needed [[Jobs]] with Cron so that the sync 
 
 
 ## Features
+* [[Folder Pools]]
+* [[Action Rule Outcomes]]
 * [[Configuration]]
 * [[Frontend]]
 * [[Rules]]
