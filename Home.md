@@ -26,6 +26,9 @@ The Final Step then is to set up the needed [[Jobs]] with Cron so that the sync 
 * [[Rules]]
 * [[Jobs]]
 
+## How Tows
+* [[howto_set_attributes]] Set Attributes like IP Address to your Host
+
 ## Advanced
 * [[Plugins]] Create an own Plugin
 * [[Plugin API]] Functions of the Plugin API
