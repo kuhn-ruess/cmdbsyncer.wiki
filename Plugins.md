@@ -1,9 +1,9 @@
 # Plugins
 
 In most Cases, I think you want to import Data into Checkmk.
-Therefore, for now, only how to build that kind of Plugin.
+Here I show how to do that. 
 
-I recommend using the file application/plugins/example_source.py as base. Inside this file are comments who describe the functions needed to perform the import. Most Logic will be the part to query the data. The cmdb-syncer part is quite simple. 
+I recommend using the file application/plugins/example_source.py as base. Inside this file are comments who describe the functions needed to perform the import. Most Logic will be the part to query the data. The cmdb-syncer part is quite simple. The full documentation can be found here [[Plugin API]]
 
 ## Steps in the Plugin
 (Refer to the example_source.py to follow that list) 
@@ -18,6 +18,7 @@ I recommend using the file application/plugins/example_source.py as base. Inside
 1. Save the object
 1. Add some Print Output if needed
 1. Done :) 
+1. Later: Manage full Host Lifecycle, see [[Plugin API]]
 
 
 
