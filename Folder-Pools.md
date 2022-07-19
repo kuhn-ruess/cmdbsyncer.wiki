@@ -11,4 +11,4 @@ The Action Rule's Outcome must be applied like this:
 
 <img width="889" alt="grafik" src="https://user-images.githubusercontent.com/899110/168561031-30294694-aaaf-451b-9ee9-a688dd10f7c6.png">
 
-If you later decide to move a host out of the pool folder, just create a specific rule which moves the host into a given Folder. The System will then automatic free the seat in the pool after moving the host. 
+The System will then automatic free the seat in the pool if you ignore the hosts, or nor folder_pool matches anymore.
