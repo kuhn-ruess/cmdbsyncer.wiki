@@ -32,7 +32,7 @@ Use this always if the System is found with your import. This helps the maintena
 A solution if your source only shows Updates will come soon. 
 ## def set_source_not_found()
 Mark the Host no longer Active. So, he will be removed e.g. from Checkmk and after the grace time you set for the maintenance job, also from our db. 
-## def set_target_update()
+## def set_export_sync()
 Mark that you have Updated the Host on your target. Not relevant for import.
 ## def need_import_sync(hours=24)
 Counterpart for set_import_sync(). Pass after how many hours you want to sync the Host Details again.
