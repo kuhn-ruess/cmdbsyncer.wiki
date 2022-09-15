@@ -10,6 +10,12 @@ The Final Step then is to set up the needed [[Jobs]] with Cron so that the sync 
 ![2022-05-16 Basic Principle](https://user-images.githubusercontent.com/899110/168561296-ee73bd15-9a8a-47aa-bea5-4759309e3849.png)
 
 
+## And the current full Workflow of the Out of the Box Plugins
+
+
+![2022-09-15 Systembild](https://user-images.githubusercontent.com/899110/190350123-e8dae735-5130-447a-92c6-fd76557e32d6.png)
+
+
 
 ## Additional Documentation (extern)
  * https://www.youtube.com/watch?v=UP9P0c0AJMQ&t=8s
