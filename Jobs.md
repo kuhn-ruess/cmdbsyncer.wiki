@@ -1,6 +1,6 @@
 # Jobs
-You need at least two Jobs for this system.
-One which import the Data (source), one to export it (target).
+You need at least three Jobs for this system.
+One which import the Data (source), one to export it (target). And the third is the management job who deletes old hosts from our Database (_./cmdbsyncer sys maintenance 7_, where 7 is the number of days after unavailable hosts will be deleted).
 
 Both of them will need an Account Configuration. Please refer to [[Configuration]] and the Account Section.
 
