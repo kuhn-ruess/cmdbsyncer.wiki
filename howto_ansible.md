@@ -48,6 +48,8 @@ The following Variables are used from the Ansible Role. You learn later how to s
 - cmk_linux_tmp:
 - cmk_agent_receiver_port
 - cmk_windows_tmp (Needed for Windows Agent only)
+- cmk_main_site (Because of possible distributed Monitoring)
+- cmk_main_server
 
 ## Using
 ### Syncer Settings
