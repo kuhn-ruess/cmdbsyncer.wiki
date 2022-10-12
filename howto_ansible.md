@@ -45,8 +45,9 @@ The following Variables are used from the Ansible Role. You learn later how to s
 - cmk_register_tls
 - cmk_register_bakery
 - cmk_delete_manual_files
-- cmk_linux_tmp:
+- cmk_linux_tmp
 - cmk_agent_receiver_port
+- cmk_discovery
 - cmk_windows_tmp (Needed for Windows Agent only)
 - cmk_main_site (Because of possible distributed Monitoring)
 - cmk_main_server
