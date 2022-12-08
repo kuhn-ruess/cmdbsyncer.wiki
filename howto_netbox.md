@@ -44,7 +44,7 @@ You can ignore this fields if not required. Also, you can sync them with your At
 #### Special Fields
 Some of the Reference Fields need even a Reverence by themselves:
 
-- Device Type → Manufacturer
+- Device Type → Manufacturer: The Attribute __manufacturer__ is needed on your host. Best would be adding this attribute in your import plugin. Some integrated plugins like Cisco DNA also handle the manufacturer attribute automatically. 
 
 
 
