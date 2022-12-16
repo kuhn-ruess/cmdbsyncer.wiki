@@ -7,13 +7,12 @@ You can either use the Ansible subfolder of this Project directly on the server 
 or use it remotely. In this second case, the syncers Rest API is used as Data source.
 #### Local Installation
 - Change into the CMDB Syncer Directory
-- Load his environment (source ENV/bin/activate) (Refer to [[Manual]] if this not is working)
+- Load his environment (source ENV/bin/activate)
 - One Time: Install the additional Requirements: _pip install -r ./ansible/requirements.txt_
 - Change to the ansible subdir: cd ./ansible
 - You are Ready
 #### Remote Installation
-- Checkout the Repo like described here: [[Download-Code]]
-- Do the steps described here: [[Manual]], but **INSIDE the Ansible Folder** (hint: here you can use an older python3 version)
+- [Checkout the Repo](../basics/checkout_code.md)
 - Copy the Inventory File: cp cmdbsyncer_inventory_rest local_cmdbsyncer_inventory_rest
 - Edit the File and set the URL (beware of Proxy) to the Syncer Installation, and set a Secret:
 <img width="442" alt="grafik" src="https://user-images.githubusercontent.com/899110/194554356-07343d56-514b-4ec6-be4a-62c337fe3ee6.png">
@@ -21,20 +20,14 @@ or use it remotely. In this second case, the syncers Rest API is used as Data so
 - The Secret is set up in the Account:
 <img width="555" alt="grafik" src="https://user-images.githubusercontent.com/899110/194554075-b1811176-19e1-4952-b133-f2a3df0950f2.png">
 - You are Ready
+
 ### Required Information
 Ansible needs some Information more, it needs to know on which Checkmk Server the Host is running, or if it is even necessary to do a certain operation like installing an Agent, or do some kind of Registration. For that, the Syncer uses an Inventory Feature. It's basically queries checkmk and asks for all Information the Syncer needs to know. This should run as Cronjob. The Command is:
 `./cmdbsyncer checkmk hosts_inventory account`. 
-Looks like this:
-
-<img width="406" alt="Bildschirmfoto 2022-10-07 um 14 41 04" src="https://user-images.githubusercontent.com/899110/194555950-94e060db-b17a-4e4a-a126-d27ec1e2225c.png">
-
 
 After the run, you can verify what the Inventory found, when you check a Host in the Frontend and Scroll to inventory:
 
-
 <img width="909" alt="Bildschirmfoto 2022-10-07 um 14 47 36" src="https://user-images.githubusercontent.com/899110/194557290-080ef513-e5ce-4809-be00-b5e34ee5e51a.png">
-
-All this Information you can use them to set up the Syncer Rules which controls the Variables for Ansible. Later more on that
 
 ### Ansible Variables
 The following Variables are used from the Ansible Role. You learn later how to set them:
@@ -54,13 +47,7 @@ The following Variables are used from the Ansible Role. You learn later how to s
 
 ## Using
 ### Syncer Settings
-You can set which Hosts you want to manage via Ansible, or deploy custom Variables to some Hosts with Ansible Host Rules:
-<img width="1503" alt="Bildschirmfoto 2022-10-07 um 15 01 58" src="https://user-images.githubusercontent.com/899110/194559994-3a34d7f4-85ff-48e6-baaa-175d5dd40379.png">
-But all the Variables you set in the Sub Menu "Rules->Ansible Rules->Custom Variables"
-There you can overwrite Rule based the Ansible Variables.
-#### Examples
-##### Set Checkmk Servername (for Registration based on site name):
-<img width="1569" alt="Bildschirmfoto 2022-10-07 um 15 04 22" src="https://user-images.githubusercontent.com/899110/194560456-e2dce60d-ebad-453f-a722-55d461b389c4.png">
+You can set which Hosts you want to manage via Ansible, or deploy custom Variables to some Hosts with the Ansible Rules.
 
 #### Set the Credentials Ansible should use contact Checkmk:
 <img width="1841" alt="grafik" src="https://user-images.githubusercontent.com/899110/194560796-c53de0c5-ff57-4c06-adfc-4ef5d930fe70.png">
